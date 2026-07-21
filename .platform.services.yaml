@@ -1,5 +1,0 @@
-# 这里列出的每个服务器都将被部署到platform.sh项目的一个容器中
-
-db:
-    type: "postgresql:15.5"
-    disk: 1024
